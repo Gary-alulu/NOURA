@@ -1,0 +1,354 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@100;300;400;500;700;900&family=Lustria&display=swap');
+
+@layer base {
+  :root {
+    /* New Color Library - Earthy Wellness Palette */
+    --color-coffee-brown: #6e553a;
+    --color-soft-beige: #c4b59a;
+    --color-warm-sand: #d7cdb8;
+    --color-muted-taupe: #b4a78e;
+    --color-off-white: #f0ede6;
+    --color-white: #ffffff;
+    --color-black: #000000;
+    
+    /* Gradients */
+    --gradient-primary: linear-gradient(135deg, #6e553a 0%, #b4a78e 100%);
+    --gradient-secondary: linear-gradient(135deg, #c4b59a 0%, #d7cdb8 100%);
+    --gradient-accent: linear-gradient(135deg, #f0ede6 0%, #d7cdb8 50%, #c4b59a 100%);
+    --gradient-warm: linear-gradient(135deg, #d7cdb8 0%, #c4b59a 50%, #b4a78e 100%);
+    --gradient-subtle: linear-gradient(135deg, #f0ede6 0%, #ffffff 100%);
+    
+    /* Text Colors */
+    --text-primary: #6e553a;
+    --text-secondary: #b4a78e;
+    --text-on-dark: #f0ede6;
+    --text-on-light: #6e553a;
+    --text-muted: #b4a78e;
+    
+    /* Background Colors */
+    --bg-primary: #c4b59a;
+    --bg-secondary: #d7cdb8;
+    --bg-card: #f0ede6;
+    --bg-overlay: rgba(240, 237, 230, 0.9);
+    
+    /* Border Colors */
+    --border-primary: #b4a78e;
+    --border-light: #d7cdb8;
+    --border-dark: #6e553a;
+    
+    /* Shadow Colors */
+    --shadow-card: rgba(110, 85, 58, 0.1);
+    --shadow-hover: rgba(110, 85, 58, 0.15);
+    --shadow-subtle: rgba(180, 167, 142, 0.1);
+    
+    /* Legacy colors (for backward compatibility) */
+    --background: 0 0% 100%;
+    --foreground: 222.2 84% 4.9%;
+    --card: 0 0% 100%;
+    --card-foreground: 222.2 84% 4.9%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 222.2 84% 4.9%;
+    --primary: 142.1 76.2% 36.3%;
+    --primary-foreground: 355.7 100% 97.3%;
+    --secondary: 173 80.4% 40%;
+    --secondary-foreground: 0 0% 100%;
+    --muted: 210 40% 96.1%;
+    --muted-foreground: 215.4 16.3% 46.9%;
+    --accent: 47.9 95.8% 53.1%;
+    --accent-foreground: 26 83.3% 14.1%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+    --border: 214.3 31.8% 91.4%;
+    --input: 214.3 31.8% 91.4%;
+    --ring: 142.1 76.2% 36.3%;
+    --radius: 0.5rem;
+  }
+
+  .dark {
+    --background: 222.2 84% 4.9%;
+    --foreground: 210 40% 98%;
+    --card: 222.2 84% 4.9%;
+    --card-foreground: 210 40% 98%;
+    --popover: 222.2 84% 4.9%;
+    --popover-foreground: 210 40% 98%;
+    --primary: 142.1 70.6% 45.3%;
+    --primary-foreground: 144.9 80.4% 10%;
+    --secondary: 173 80.4% 40%;
+    --secondary-foreground: 210 40% 98%;
+    --muted: 217.2 32.6% 17.5%;
+    --muted-foreground: 215 20.2% 65.1%;
+    --accent: 47.9 95.8% 53.1%;
+    --accent-foreground: 26 83.3% 14.1%;
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 210 40% 98%;
+    --border: 217.2 32.6% 17.5%;
+    --input: 217.2 32.6% 17.5%;
+    --ring: 142.1 70.6% 45.3%;
+  }
+}
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* New Color Library - Earthy Wellness Palette */
+    --color-coffee-brown: #6e553a;
+    --color-soft-beige: #c4b59a;
+    --color-warm-sand: #d7cdb8;
+    --color-muted-taupe: #b4a78e;
+    --color-off-white: #f0ede6;
+    --color-white: #ffffff;
+    --color-black: #000000;
+    
+    /* Gradients */
+    --gradient-primary: linear-gradient(135deg, #6e553a 0%, #b4a78e 100%);
+    --gradient-secondary: linear-gradient(135deg, #c4b59a 0%, #d7cdb8 100%);
+    --gradient-accent: linear-gradient(135deg, #f0ede6 0%, #d7cdb8 50%, #c4b59a 100%);
+    --gradient-warm: linear-gradient(135deg, #d7cdb8 0%, #c4b59a 50%, #b4a78e 100%);
+    --gradient-subtle: linear-gradient(135deg, #f0ede6 0%, #ffffff 100%);
+    
+    /* Text Colors */
+    --text-primary: #6e553a;
+    --text-secondary: #b4a78e;
+    --text-on-dark: #f0ede6;
+    --text-on-light: #6e553a;
+    --text-muted: #b4a78e;
+    
+    /* Background Colors */
+    --bg-primary: #c4b59a;
+    --bg-secondary: #d7cdb8;
+    --bg-card: #f0ede6;
+    --bg-overlay: rgba(240, 237, 230, 0.9);
+    
+    /* Border Colors */
+    --border-primary: #b4a78e;
+    --border-light: #d7cdb8;
+    --border-dark: #6e553a;
+    
+    /* Shadow Colors */
+    --shadow-card: rgba(110, 85, 58, 0.1);
+    --shadow-hover: rgba(110, 85, 58, 0.15);
+    --shadow-subtle: rgba(180, 167, 142, 0.1);
+    
+    /* Legacy colors (for backward compatibility) */
+    --background: 0 0% 100%;
+    --foreground: 222.2 84% 4.9%;
+    --card: 0 0% 100%;
+    --card-foreground: 222.2 84% 4.9%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 222.2 84% 4.9%;
+    --primary: 142.1 76.2% 36.3%;
+    --primary-foreground: 355.7 100% 97.3%;
+    --secondary: 173 80.4% 40%;
+    --secondary-foreground: 0 0% 100%;
+    --muted: 210 40% 96.1%;
+    --muted-foreground: 215.4 16.3% 46.9%;
+    --accent: 47.9 95.8% 53.1%;
+    --accent-foreground: 26 83.3% 14.1%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+    --border: 214.3 31.8% 91.4%;
+    --input: 214.3 31.8% 91.4%;
+    --ring: 142.1 76.2% 36.3%;
+    --radius: 0.5rem;
+  }
+
+  .dark {
+    --background: 222.2 84% 4.9%;
+    --foreground: 210 40% 98%;
+    --card: 222.2 84% 4.9%;
+    --card-foreground: 210 40% 98%;
+    --popover: 222.2 84% 4.9%;
+    --popover-foreground: 210 40% 98%;
+    --primary: 142.1 70.6% 45.3%;
+    --primary-foreground: 144.9 80.4% 10%;
+    --secondary: 173 80.4% 40%;
+    --secondary-foreground: 210 40% 98%;
+    --muted: 217.2 32.6% 17.5%;
+    --muted-foreground: 215 20.2% 65.1%;
+    --accent: 47.9 95.8% 53.1%;
+    --accent-foreground: 26 83.3% 14.1%;
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 210 40% 98%;
+    --border: 217.2 32.6% 17.5%;
+    --input: 217.2 32.6% 17.5%;
+    --ring: 142.1 70.6% 45.3%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-[var(--border)];
+  }
+  body {
+    @apply bg-beige text-coffee;
+    font-family: var(--font-roboto), 'Roboto', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+    font-weight: 300;
+    font-size: 1rem;
+    line-height: 1.6;
+    color: var(--text-primary);
+    background-color: var(--bg-primary);
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-lustria), 'Lustria', serif;
+    font-weight: 700;
+    margin-bottom: 0.5em;
+    color: var(--text-primary);
+  }
+  
+  h2 {
+    font-size: 3.5rem;
+    line-height: 1.1;
+    color: var(--text-primary);
+  }
+  
+  h3 {
+    font-size: 3rem;
+    line-height: 1.2;
+    color: var(--text-primary);
+  }
+  
+  h4 {
+    font-size: 2.125rem;
+    line-height: 1.3;
+    color: var(--text-primary);
+  }
+  
+  h5 {
+    font-size: 1.25rem;
+    line-height: 1.4;
+    color: var(--text-primary);
+  }
+  
+  h6 {
+    font-size: 1.1875rem;
+    line-height: 1.4;
+    color: var(--text-primary);
+  }
+  
+  p {
+    font-family: var(--font-roboto), 'Roboto', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+    font-weight: 300;
+    margin-bottom: 1rem;
+  }
+  
+  button {
+    font-family: var(--font-roboto), 'Roboto', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+    font-weight: 500;
+    font-size: 1.4375rem;
+  }
+}
+
+/* Color Library Utilities */
+@layer utilities {
+  /* Background colors */
+  .bg-coffee { background-color: var(--color-coffee-brown); }
+  .bg-beige { background-color: var(--color-soft-beige); }
+  .bg-sand { background-color: var(--color-warm-sand); }
+  .bg-taupe { background-color: var(--color-muted-taupe); }
+  .bg-offwhite { background-color: var(--color-off-white); }
+  
+  /* Text colors */
+  .text-coffee { color: var(--color-coffee-brown); }
+  .text-beige { color: var(--color-soft-beige); }
+  .text-sand { color: var(--color-warm-sand); }
+  .text-taupe { color: var(--color-muted-taupe); }
+  .text-offwhite { color: var(--color-off-white); }
+  
+  /* Border colors */
+  .border-coffee { border-color: var(--color-coffee-brown); }
+  .border-beige { border-color: var(--color-soft-beige); }
+  .border-sand { border-color: var(--color-warm-sand); }
+  .border-taupe { border-color: var(--color-muted-taupe); }
+  .border-offwhite { border-color: var(--color-off-white); }
+  
+  /* Gradient backgrounds */
+  .bg-gradient-primary { background: var(--gradient-primary); }
+  .bg-gradient-secondary { background: var(--gradient-secondary); }
+  .bg-gradient-accent { background: var(--gradient-accent); }
+  .bg-gradient-warm { background: var(--gradient-warm); }
+  .bg-gradient-subtle { background: var(--gradient-subtle); }
+  
+  /* Shadow utilities */
+  .shadow-card { box-shadow: 0 4px 6px -1px var(--shadow-card), 0 2px 4px -1px var(--shadow-card); }
+  .shadow-hover { box-shadow: 0 10px 15px -3px var(--shadow-hover), 0 4px 6px -2px var(--shadow-hover); }
+  .shadow-subtle { box-shadow: 0 1px 3px 0 var(--shadow-subtle), 0 1px 2px -1px var(--shadow-subtle); }
+}
+
+/* Custom animations */
+@layer utilities {
+  .animate-fade-in {
+    animation: fadeIn 0.5s ease-in-out;
+  }
+  
+  .animate-slide-up {
+    animation: slideUp 0.5s ease-out;
+  }
+  
+  .animate-scale-in {
+    animation: scaleIn 0.3s ease-out;
+  }
+  
+  @keyframes fadeIn {
+    0% { opacity: 0; }
+    100% { opacity: 1; }
+  }
+  
+  @keyframes slideUp {
+    0% { transform: translateY(20px); opacity: 0; }
+    100% { transform: translateY(0); opacity: 1; }
+  }
+  
+  @keyframes scaleIn {
+    0% { transform: scale(0.9); opacity: 0; }
+    100% { transform: scale(1); opacity: 1; }
+  }
+
+  @keyframes blob {
+    0% {
+      transform: translate(0px, 0px) scale(1);
+    }
+    33% {
+      transform: translate(30px, -50px) scale(1.1);
+    }
+    66% {
+      transform: translate(-20px, 20px) scale(0.9);
+    }
+    100% {
+      transform: translate(0px, 0px) scale(1);
+    }
+  }
+
+  .animate-blob {
+    animation: blob 7s infinite;
+  }
+
+  .animation-delay-2000 {
+    animation-delay: 2s;
+  }
+
+  .animation-delay-4000 {
+    animation-delay: 4s;
+  }
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #c1c1c1;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #a8a8a8;
+}
