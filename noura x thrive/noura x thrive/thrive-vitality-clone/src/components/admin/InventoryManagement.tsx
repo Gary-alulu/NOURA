@@ -1,0 +1,1 @@
+import { Plus, Edit2, Trash2, Package, AlertTriangle, TrendingUp, TrendingDown, Search, Filter, Download, Upload, DollarSign, Clock } from 'lucide-react';
